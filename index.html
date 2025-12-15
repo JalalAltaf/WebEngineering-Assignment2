@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="registerForm">
+
+        <div class="field">
+            <input type="text" id="fname">
+            <label>First Name</label>
+        </div>
+
+        <div class="field">
+            <input type="text" id="lname">
+            <label>Last Name</label>
+        </div>
+
+        <div class="field">
+            <input type="text" id="sname">
+            <label>Surname / Family Name</label>
+        </div>
+
+        <div class="field">
+            <input type="email" id="email">
+            <label>Email</label>
+        </div>
+
+        <div class="field">
+            <input type="password" id="password">
+            <label>Password</label>
+        </div>
+
+        <div class="field">
+            <input type="password" id="confirmPassword">
+            <label>Confirm Password</label>
+        </div>
+
+        <div class="gender">
+            <p>Gender</p>
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+
+        <div class="field">
+            <select id="country">
+                <option value="">Select Country</option>
+                <option>Pakistan</option>
+                <option>India</option>
+                <option>UK</option>
+            </select>
+        </div>
+
+        <div class="terms">
+            <input type="checkbox" id="terms">
+            <label>I agree to Terms & Conditions</label>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+    </form>
+</div>
+
+<!-- Summary Section -->
+<div id="summary" class="summary">
+    <h3>Registration Summary</h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
